@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 name 'rsg-cctv'
 author 'RexShack'
-version '1.0.0'
+version '1.0.1'
 repository 'https://github.com/Rexshack-FiveM/rsg-cctv'
 description 'RSG security cameras for FiveM for GTA V Enhanced: public cameras for the police, private cameras for homes and businesses, and evidence of crimes'
 shared_scripts { '@rsg-core/shared/locale.lua', '@rsg-core/shared/callback.lua', 'shared/config.lua', 'shared/cameras.lua' }

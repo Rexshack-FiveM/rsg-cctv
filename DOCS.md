@@ -47,7 +47,7 @@ Without a place it takes that of the nearest camera. Without anything it prints 
 
 ## Exports
 Server:
-- `Alarm(site, people, kind)`: a robbery's alarm. `site` such as `store:9`, `jewel`, `paleto`, `casino`, `bank:legion`; `people` a list of server ids. Returns `true` (cameras work), `false` (dark: do not send your own warning) or `nil` (no cameras).
+- `Alarm(site, people, kind)`: a robbery's alarm. `site` such as `store:9`, `jewel`, `paleto`, `casino`, `kortz`, `bank:legion`; `people` a list of server ids. Returns `true` (cameras work), `false` (dark: do not send your own warning) or `nil` (no cameras).
 - `Crime(src, kind, site)`: another crime where the player is now. `kind` is a text `kind_<name>`; `site` is optional. `true` when a camera saw it.
 - `IsWatched(site)`: `true`, `false` (dark) or `nil` (none).
 
@@ -73,6 +73,9 @@ Nothing here has been tested in game yet.
 - Shooting a camera, the sparks and the sounds.
 - Whether players far away show up in the picture, and how the rooms of homes and clubs look from outside.
 - The tablet in the hand while watching.
+
+## 1.0.1: Kortz Center
+Three public cameras at the Kortz Center (site `kortz`), one at each way in of rsg-kortzheist, with a power box on the terrace. The camera at the staff door is where the game has one; the two poles are estimates to check in game.
 
 ## Support
 - https://buymeacoffee.com/rexshack

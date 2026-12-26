@@ -40,6 +40,9 @@ PublicSites = {
     jewel = { label = 'Rockford Hills, Vangelico', cams = { cam(-627.54, -239.74, 40.33, -35, 5.78), cam(-627.51, -229.51, 40.24, -35, -95.78), cam(-620.30, -224.31, 40.23, -35, 165.78),
         cam(-622.57, -236.30, 40.31, -35, 5.78) }, box = vector3(-625.79, -216.20, 58.6) }, -- the box is on the roof, at the end of the way up
     casino = { label = 'Vinewood Park Drive, Diamond Casino', cams = { pole(984.0, 60.5, 79.99, 992.5, 76.0), pole(970.0, 18.6, 79.99, 978.4, 18.7) } },
+    -- The first camera is one of the game's own; the poles look at the manhole and the loading bay.
+    kortz = { label = 'Pacific Bluffs, Kortz Center', cams = { { pos = vector3(-2182.99, 251.08, 187.24), pitch = -45.0, yaw = 96.7, outside = true }, pole(-2297.0, 226.0, 166.77, -2303.97, 218.78), pole(-2341.0, 263.0, 165.32, -2350.10, 261.16) },
+        box = vector3(-2230.89, 327.80, 174.59) },
 }
 
 -- The public garages of rsg-garages: a pole two metres behind the point where players stand, looking at the parking bays.

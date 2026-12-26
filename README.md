@@ -3,7 +3,7 @@
 Security cameras for the RSG framework (FiveM for GTA V Enhanced). Police watch the public ones from their tablet, players put up their own, and a camera that sees a crime saves evidence.
 
 ## Features
-- **Public cameras** at the 20 stores, the banks, the bank in Paleto Bay, the jewel store, the casino and the 12 public garages. Officers on duty watch them live: **Cameras** in the police tablet.
+- **Public cameras** at the 20 stores, the banks, the bank in Paleto Bay, the jewel store, the casino, the Kortz Center and the 12 public garages. Officers on duty watch them live: **Cameras** in the police tablet.
 - **Private cameras**: buy a security camera at YouTool ($600), use it at your own home, bar, nightclub, import/export company or weapons plant, choose a spot on a wall and point it. Watch it with the **Cameras** app on the phone. 4 for a home, 8 for a business, inside or outside.
 - **Evidence**: a working camera that sees a crime saves the time, place, clothing, weapon and number plate. There is a name only when the face was not covered. Kept for 7 days.
 - **Beating them**: shoot a camera, or cut the power at the box of the place (10 seconds). The police see that it is offline. Public cameras are repaired after 25 minutes, private ones by their owner ($150).
@@ -22,6 +22,9 @@ Security cameras for the RSG framework (FiveM for GTA V Enhanced). Police watch 
 
 ## Discord log
 Channel `cctv`. Set `set rsg_webhook_cctv "https://discord.com/api/webhooks/..."` (or the default `set rsg_webhook`) in server.cfg. Logged: private cameras (`Config.LogPrivate`), warrants (`Config.LogWarrants`), cameras shot and power cut (`Config.LogSabotage`), staff (`Config.LogAdmin`) and, off by default, every piece of evidence (`Config.LogEvidence`).
+
+## 1.0.1: Kortz Center
+Three public cameras at the Kortz Center (site `kortz`), one at each way in of rsg-kortzheist, with a power box on the terrace. The camera at the staff door is where the game has one; the two poles are estimates to check in game.
 
 ## Support
 - https://buymeacoffee.com/rexshack
