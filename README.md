@@ -38,3 +38,6 @@ The owner of rsg-weedshop can buy cameras for the shop. Selling weed without pap
 
 ## 1.0.4: helicopter tours
 The owner of rsg-helitours can buy cameras for the office and the door.
+
+## 1.0.5: weapon smuggling
+Selling smuggled weapons to the buyer of rsg-smuggling (`crime:smuggling`) is saved as weapon dealing when a camera sees it.

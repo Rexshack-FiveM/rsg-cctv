@@ -53,7 +53,7 @@ Config.MergeSeconds = 180    -- the same person at the same place within this ti
 Config.CarMinutes = 10       -- after a crime, a camera outside that sees them in a car within this time adds the number plate
 Config.Violence = true       -- hurting somebody with a weapon in front of a camera
 -- Crimes that are paid on the spot, by their reason in the money ledger, and the kind they are saved as (text kind_<name>).
-Config.Crimes = { ['crime:streetdealer'] = 'dealing', ['crime:weedshop'] = 'dealing', ['crime:chopshop'] = 'carcrime', ['crime:cartheft'] = 'carcrime', ['crime:stashhouse'] = 'theft', ['crime:securityvan'] = 'robbery' }
+Config.Crimes = { ['crime:streetdealer'] = 'dealing', ['crime:weedshop'] = 'dealing', ['crime:chopshop'] = 'carcrime', ['crime:cartheft'] = 'carcrime', ['crime:stashhouse'] = 'theft', ['crime:securityvan'] = 'robbery', ['crime:smuggling'] = 'arms' }
 -- Masks (component 1) that do not hide the face, and hats (prop 0) that do, by drawable number. 0 male, 1 female.
 Config.OpenMasks = { [0] = {}, [1] = {} }
 Config.FaceHats = { [0] = {}, [1] = {} }
