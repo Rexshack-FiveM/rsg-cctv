@@ -80,3 +80,12 @@ Three public cameras at the Kortz Center (site `kortz`), one at each way in of r
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store
+
+## 1.0.2: car wash
+The owner of rsg-carwash can buy cameras for the car wash.
+
+## 1.0.3: weed shop
+The owner of rsg-weedshop can buy cameras for the shop. Selling weed without papers at its counter (`crime:weedshop`) is saved as dealing when a camera sees it.
+
+## 1.0.4: helicopter tours
+The owner of rsg-helitours can buy cameras for the office and the door.

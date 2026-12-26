@@ -66,6 +66,9 @@ PrivatePlaces = {
     ['business:vanillaunicorn'] = { kind = 'business', label = 'Vanilla Unicorn', at = vector3(118.0, -1291.0, 28.5), resource = 'rsg-business', id = 'vanillaunicorn' },
     ['company:importexport'] = { kind = 'company', label = 'Import and export company', at = vector3(1019.12, -2511.69, 28.3), resource = 'rsg-importexport', world = 46001,
         ipl = { 'ex_exec_warehouse_placement_interior_1_int_warehouse_s_dlc_milo_', 'ex_exec_warehouse_placement_interior_0_int_warehouse_m_dlc_milo_', 'ex_exec_warehouse_placement_interior_2_int_warehouse_l_dlc_milo_' } },
+    ['carwash:handson'] = { kind = 'company', label = 'Hands On Car Wash', at = vector3(26.39, -1409.89, 28.33), resource = 'rsg-carwash', world = 47001 },
+    ['weedshop:smoke'] = { kind = 'company', label = 'Smoke on the Water', at = vector3(-1163.27, -1566.26, 3.43), resource = 'rsg-weedshop', world = 48001 },
+    ['helitours:higgins'] = { kind = 'company', label = 'Higgins Helitours', at = vector3(-751.05, -1510.79, 3.99), resource = 'rsg-helitours', world = 49001 },
     ['plant:weapons'] = { kind = 'plant', label = 'Weapons plant', at = vector3(849.60, 3021.70, 41.3), resource = 'rsg-weaponplant', world = 45001 },
 }
 -- The nightclubs of rsg-nightclubs: the pavement in front of the door.
