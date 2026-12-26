@@ -19,10 +19,6 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 h2 { margin: 20px 0 8px; font-size: 15px; }
 h2:first-child { margin-top: 0; }
 .help { margin: 0 0 14px; color: var(--muted); line-height: 1.5; }
-.filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
-.filters .btn { min-width: 0; padding: 6px 12px; font-size: 13px; }
-.filters .btn[aria-pressed="true"] { outline: 2px solid var(--accent); }
-.filters .btn[aria-pressed="true"]::before { content: '✓ '; }
 .card { padding: 13px 16px; margin-bottom: 10px; border-radius: 14px; background: var(--card); }
 .top { display: flex; align-items: center; gap: 12px; }
 .top .name { flex: 1; min-width: 0; font-weight: 600; font-size: 15px; overflow-wrap: anywhere; }
@@ -43,7 +39,6 @@ small { display: block; margin-top: 3px; color: var(--muted); font-size: 13px; f
 .btn.stop { background: #b84800; font-weight: 600; }
 .btn.stop:hover:not(:disabled) { background: #a64100; }
 .people { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
-.plan { margin: 11px 0 0; }
 .person { display: flex; align-items: center; gap: 10px; padding: 4px 0; }
 .person span { flex: 1; }
 .person .btn { padding: 6px 12px; }

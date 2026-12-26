@@ -172,7 +172,7 @@ CreateThread(function()
         local ped = PlayerPedId()
         if Config.Shoot and not K.view and IsPedArmed(ped, 4) then
             local pos, close = GetEntityCoords(ped), {}
-            for id, c in pairs(K.cams) do if not c.broken and #(pos - c.pos) < Config.HitDistance then close[#close + 1] = c end end
+            for _, c in pairs(K.cams) do if not c.broken and #(pos - c.pos) < Config.HitDistance then close[#close + 1] = c end end
             if #close > 0 then
                 wait = 0
                 local untilTime = GetGameTimer() + 1000

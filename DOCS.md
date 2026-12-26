@@ -92,3 +92,6 @@ The owner of rsg-helitours can buy cameras for the office and the door.
 
 ## 1.0.5: weapon smuggling
 Selling smuggled weapons to the buyer of rsg-smuggling (`crime:smuggling`) is saved as weapon dealing when a camera sees it.
+
+## 1.0.6: clean-up
+Unused code is gone. Nothing works differently.

@@ -1,5 +1,5 @@
 -- Staff: more public cameras, other places for power boxes, and repairs. /cctvadmin [cam|box|delete|repair] [place]
-local core, sites, cams, fail = V.core, V.sites, V.cams, V.fail
+local sites, cams, fail = V.sites, V.cams, V.fail
 if not Config.StaffCommand then return end
 
 local function staff(src) return src > 0 and IsPlayerAceAllowed(src, Config.Ace) end

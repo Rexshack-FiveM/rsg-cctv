@@ -1,5 +1,5 @@
 -- Evidence: what the cameras saw of a crime. A name is only kept when the face was not covered.
-local core, sites, cams, fail = V.core, V.sites, V.cams, V.fail
+local core, sites, cams = V.core, V.sites, V.cams
 local open = {}   -- [src] = { [site] = entry }: entries that can still get more
 local follow = {} -- [src] = { entry, till }: no number plate yet
 
