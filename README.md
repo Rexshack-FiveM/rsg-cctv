@@ -44,3 +44,6 @@ Selling smuggled weapons to the buyer of rsg-smuggling (`crime:smuggling`) is sa
 
 ## 1.0.6: clean-up
 Unused code is gone. Nothing works differently.
+
+## License
+Copyright (C) 2026 RexShack. Released under the [GNU General Public License v3.0](LICENSE) (GPLv3).
