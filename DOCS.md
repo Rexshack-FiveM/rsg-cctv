@@ -95,3 +95,6 @@ Selling smuggled weapons to the buyer of rsg-smuggling (`crime:smuggling`) is sa
 
 ## 1.0.6: clean-up
 Unused code is gone. Nothing works differently.
+
+## 1.0.7: ATM robberies
+Pulling a cash machine out (rsg-atmrobbery) is saved as a robbery when a camera sees it, and so is getting away with the money.
